@@ -1,37 +1,23 @@
-# Configuracion de workspace para Windows 11
+# Rose Pine Windows 11 Setup
 
-Este proyecto es un script de Powershell que aplica mi configuracion de tema de Windows 11 y otros programas de utilidad. La idea es que cada vez que instale Windows, pueda simplemente ejecutar este script y tener mi configuracion habitual lista.
+A personal Windows 11 setup script inspired by the Rose Pine theme. The repository includes PowerShell scripts and related customization files.
 
-## Como usar
+## Status
 
-1. Descarga el script de configuracion de tema y los archivos de configuracion necesarios.
-2. Abre una consola de Powershell como administrador.
-3. Ejecuta el script de configuracion de tema.
+This project is in beta. Review the scripts before running them, especially because setup commands may install software or change Windows settings. Back up important files and create a restore point first.
 
-## Que se incluye en la configuracion
+## Download
 
-* Tema de Windows 11.
-* Programas de utilidad:
-	+ Chocolatey (para instalar paquetes de software).
-	+ Git (control de versiones).
-	+ Visual Studio Code (editor de codigo).
-	+ Node.js (entorno de ejecucion de JavaScript).
+```powershell
+Invoke-WebRequest -Uri https://raw.githubusercontent.com/JessVolet/TIW-ROSE-PINE-11/main/tiw-rosepine-11.ps1 -OutFile tiw-rosepine-11.ps1
+```
 
-## Que se incluye en el tema
+Open PowerShell as Administrator only if the instructions for a particular step require it, then follow the prompts.
 
-* Iconos de carpeta personalizados.
-* Fuentes y colores personalizados.
-* Configuracion de la barra de tareas.
-* Configuracion del menu Inicio.
+## Credits
 
-## Instalacion (Acutalmente en beta)
+Based on [rosepine-theme-windows](https://github.com/darkthemer/rosepine-theme-windows).
 
-* Para instalar el tema, ejecuta el siguiente comando en la consola de Powershell:
-	+ `Invoke-WebRequest -Uri https://raw.githubusercontent.com/Jov-glitch/TIW-ROSE-PINE-11/main/tiw-rosepine-11.ps1 -OutFile tiw-rosepine-11.ps1`
+## En español
 
-
-## Credito
-
-
-Este proyecto esta basado en el proyecto de [rosepine-theme-windows](https://github.com/darkthemer/rosepine-theme-windows) de darkthemer.
-
+Script personal para configurar Windows 11 con inspiración en Rose Pine. El proyecto está en beta; revisa los scripts antes de ejecutarlos porque pueden instalar programas o cambiar opciones del sistema. Haz una copia de seguridad y crea un punto de restauración.
